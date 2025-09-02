@@ -21,7 +21,7 @@ This implements the Week 05 tutorial/mini-project requirements.
   - Scans **QR codes** using `expo-camera`.
   - On scanning:
     - Displays an **Alert** with:
-      - Title: `"QR code by <unikey>"`.
+      - Title: `"QR code by zeli0384"`.
       - Message: the scanned URL.
     - Buttons:
       - **Cancel** → reset scanning, allow another scan.
@@ -29,7 +29,6 @@ This implements the Week 05 tutorial/mini-project requirements.
     ![Home](./screenshots/camera.jpg)
 3. **External WebView Page (`externalwebview.tsx`)**
   - Loads the scanned URL inside the app.
-  - Defaults to `https://google.com` if no URL is passed.
     ![Home](./screenshots/webview.jpg)
 4. **Navigation**
   - Implemented with **expo-router Tabs**.
